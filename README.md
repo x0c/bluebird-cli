@@ -1,5 +1,9 @@
 # bluebird
 
+<!-- no-claude-badge:start -->
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-dc2626.svg)](./LICENSE) [![Anthropic Claude: Prohibited](https://img.shields.io/badge/Anthropic_Claude-Prohibited-dc2626.svg)](./LICENSE)
+<!-- no-claude-badge:end -->
+
 An agent-friendly command-line client for [Bluebird](https://bluebird.caozc.top), a weather-discovery service that finds "good weather moments" — sunset glow, crystal-clear skies, starry nights, rainbows, and nine other photogenic atmospheric scenes — rather than just reporting temperature and rain chance.
 
 `bluebird` is designed for two audiences at once:
